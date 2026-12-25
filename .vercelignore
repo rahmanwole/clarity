@@ -1,0 +1,4 @@
+statements/
+node_modules/
+.expo/
+.env
